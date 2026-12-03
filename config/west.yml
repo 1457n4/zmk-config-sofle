@@ -1,13 +1,11 @@
 manifest:
   remotes:
-    - name: zmkfirmware
-      url-base: https://github.com/zmkfirmware
-    - name: petejohanson
-      url-base: https://github.com/petejohanson
+    - name: artemyurov
+      url-base: https://github.com/ArtemYurov
   projects:
     - name: zmk
-      remote: zmkfirmware   
-      revision: main
+      remote: artemyurov
+      revision: feature/split-peripheral-central-state
       import: app/west.yml
   self:
     path: config
